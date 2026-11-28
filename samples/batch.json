@@ -1,0 +1,5 @@
+[
+  "tool --name \"Ada Lovelace\"",
+  "echo 'a b' c",
+  ""
+]
